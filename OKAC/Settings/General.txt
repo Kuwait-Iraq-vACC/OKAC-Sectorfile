@@ -85,7 +85,7 @@ m_MessageErrorLevel:4
 m_PointOutLevel:3
 m_HandoffRequestLevel:0
 m_CoordinationRequestLevel:4
-m_HandoffAcceptLevel:1
+m_HandoffAcceptLevel:0
 m_HandoffRefuseLevel:3
 m_CoordinationAcceptLevel:2
 m_CoordinationRefuseLevel:2
